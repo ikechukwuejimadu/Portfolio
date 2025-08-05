@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ikechukwu Ejimadu | Futuristic Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+  <!-- Background Particles -->
+  <div id="particles-js"></div>
+
+  <!-- Cursor Trail -->
+  <div class="cursor-fx"></div>
+
+  <!-- 3D Avatar Container -->
+  <div id="avatar-container"></div>
+
+  <!-- Header & Navigation -->
+  <header class="header" id="home">
+    <div class="container">
+      <nav>
+        <img src="logo.png" alt="Ikechukwu Ejimadu Logo" class="logo" />
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="controls">
+          <button id="voice-btn" title="Voice Command"><i class="fas fa-microphone"></i></button>
+          <button id="theme-toggle" title="Toggle Light/Dark Mode"><i class="fas fa-circle"></i></button>
+          <div class="burger"><i class="fas fa-bars"></i></div>
+        </div>
+      </nav>
+
+      <div class="hero">
+        <h1>Welcome to My Digital Presence</h1>
+        <p class="subtitle" id="typing-text"></p>
+        <p class="intro">
+          A tech-savvy Social Media Manager & Executive Support Specialist driving digital innovation, engagement, and operational excellence across global organizations.
+        </p>
+        <a href="#contact" class="btn pulse">Connect With Me</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="section about">
+    <div class="container">
+      <h3 class="section-title">About Me</h3>
+      <div class="about-content">
+        <p>
+          I'm a <strong>digital strategist and executive support specialist</strong> with over 3 years of experience in social media management, CRM systems, and high-level administrative support. My work blends creativity, technology, and precision to amplify brand visibility and streamline operations.
+        </p>
+        <p>
+          From growing social media followings by <strong>10x</strong> to automating workflows with <strong>Highlevel CRM</strong>, I thrive in fast-paced, tech-forward environments. I’ve supported U.S.-based insurance agencies, healthcare staffing firms, and media companies with seamless communication and digital optimization.
+        </p>
+        <p>
+          Beyond the office, I co-host <strong>The NPPC</strong>, a political podcast empowering Nigerian youth with civic awareness through sharp analysis and engaging storytelling.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section experience">
+    <div class="container">
+      <h3 class="section-title">Professional Journey</h3>
+      <div class="timeline">
+        <!-- (Same as before, omitted for brevity — include all jobs) -->
+        <!-- Use previous timeline HTML -->
+      </div>
+
+      <!-- SVG Data Visualization -->
+      <div class="chart-container">
+        <h4>Social Media Growth Impact</h4>
+        <svg id="growth-chart" width="100%" height="200"></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <h3 class="section-title">Core Competencies</h3>
+      <div class="skills-grid">
+        <div class="skill-card" data-skill="95">
+          <h5>Social Media Strategy</h5>
+          <div class="bar"><span class="fill"></span></div>
+        </div>
+        <!-- Add all other skills -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h3 class="section-title">Get In Touch</h3>
+      <p class="contact-text">
+        Ready to elevate your digital presence or streamline operations? Let’s connect.
+      </p>
+      <div class="contact-info">
+        <p><i class="fas fa-phone"></i> +234 813 719 8889</p>
+        <p><i class="fas fa-envelope"></i> <a href="mailto:theikechukwuejimadu@gmail.com">theikechukwuejimadu@gmail.com</a></p>
+        <p><i class="fab fa-linkedin"></i> <a href="https://linkedin.com/in/ikechukwuejimadu" target="_blank">linkedin.com/in/ikechukwuejimadu</a></p>
+      </div>
+      <a href="#home" class="btn glow">Back to Top</a>
+    </div>
+  </section>
+
+  <!-- AI Chatbot -->
+  <div id="chatbot" class="chatbot-closed">
+    <div class="chatbot-header" id="chatbot-toggle">
+      <h5>Ask Ikechukwu AI</h5>
+      <i class="fas fa-robot"></i>
+    </div>
+    <div class="chatbot-body" id="chatbot-body">
+      <p><strong>AI:</strong> Hi! I'm your AI assistant. Ask me about Ikechukwu's experience, skills, or projects.</p>
+    </div>
+    <div class="chatbot-input">
+      <input type="text" id="chat-input" placeholder="Type your question..." />
+      <button id="send-btn"><i class="fas fa-paper-plane"></i></button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Ikechukwu Ejimadu. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="chatbot.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
